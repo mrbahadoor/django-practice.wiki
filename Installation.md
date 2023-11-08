@@ -8,13 +8,13 @@ pip install virtualenv
 python -m venv `myenv`
 
 ### 4. Activate env
-source myenv/Scripts/activate
+source `myenv`/Scripts/activate
 
 ### 5. Install django
 pip install django
 
 ### 6. Create django project
-django-admin startproject mysite .
+django-admin startproject `mysite` .
 
 ### 7. Run django server
 python manage.py runserver
