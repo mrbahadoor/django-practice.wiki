@@ -5,7 +5,7 @@ pip freeze
 pip install virtualenv
 
 ### 3. Create env
-python -m venv myenv
+python -m venv `myenv`
 
 ### 4. Activate env
 source myenv/Scripts/activate
