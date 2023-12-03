@@ -8,7 +8,8 @@ pip install virtualenv
 python -m venv `myenv`
 
 ### 4. Activate env
-source `myenv`/Scripts/activate
+windows: source `myenv`/Scripts/activate
+linux: source `myenv`/bin/activate
 
 ### 5. Install django
 pip install django
